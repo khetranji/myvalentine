@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beautiful Zoya 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .special-page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .special-content {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 3rem;
+            max-width: 800px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            animation: specialFadeIn 1s ease;
+            z-index: 10;
+        }
+
+        @keyframes specialFadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8) translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        .special-title {
+            font-family: 'Pacifico', cursive;
+            font-size: 3.5rem;
+            color: #ff1493;
+            margin-bottom: 2rem;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        @keyframes heartbeat {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            14% {
+                transform: scale(1.1);
+            }
+
+            28% {
+                transform: scale(1);
+            }
+
+            42% {
+                transform: scale(1.1);
+            }
+
+            56% {
+                transform: scale(1);
+            }
+        }
+
+        .love-letter {
+            font-size: 1.3rem;
+            color: #333;
+            line-height: 2;
+            margin: 2rem 0;
+            font-weight: 300;
+            text-align: left;
+        }
+
+        .love-letter strong {
+            color: #ff1493;
+            font-weight: 600;
+        }
+
+        .romantic-quote {
+            font-family: 'Pacifico', cursive;
+            font-size: 1.8rem;
+            color: #c71585;
+            margin: 2rem 0;
+            padding: 2rem;
+            background: linear-gradient(135deg, rgba(255, 182, 193, 0.3), rgba(255, 105, 180, 0.3));
+            border-radius: 20px;
+            border-left: 5px solid #ff1493;
+        }
+
+        .special-message-box {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ff1493 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 20px;
+            margin: 2rem 0;
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+
+        .back-button {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            text-decoration: none;
+            margin-top: 2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .back-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(102, 126, 234, 0.4);
+        }
+
+        .raining-hearts {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        .rain-heart {
+            position: absolute;
+            font-size: 2rem;
+            animation: rainDown 4s linear infinite;
+            opacity: 0;
+        }
+
+        @keyframes rainDown {
+            0% {
+                top: -10%;
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 1;
+            }
+
+            90% {
+                opacity: 1;
+            }
+
+            100% {
+                top: 110%;
+                opacity: 0;
+            }
+        }
+
+        /* Mobile responsiveness */
+        @media (max-width: 768px) {
+            .special-title {
+                font-size: 2.5rem;
+            }
+
+            .love-letter {
+                font-size: 1.1rem;
+                line-height: 1.8;
+            }
+
+            .romantic-quote {
+                font-size: 1.3rem;
+                padding: 1.5rem;
+            }
+
+            .special-message-box {
+                font-size: 1rem;
+                padding: 1.5rem;
+            }
+
+            .special-content {
+                padding: 2rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="hearts-background"></div>
+    <div class="raining-hearts" id="rainingHearts"></div>
+
+    <div class="special-page">
+        <div class="special-content">
+            <h1 class="special-title">I Knew It, Zoya! 💖✨</h1>
+
+            <div class="love-letter">
+                <p><strong>My Dearest Zoya,</strong></p>
+
+                <p>You just made my heart skip a beat! Every single day with you feels like Valentine's Day. You are not
+                    just my love; you are my best friend, my confidant, my everything.</p>
+
+                <p><strong>Zoya</strong>, when I look at you, I see my future. I see lazy Sunday mornings, spontaneous
+                    adventures, quiet evenings, and endless laughter. You make ordinary moments extraordinary just by
+                    being you.</p>
+
+                <p>Your smile lights up my darkest days. Your laugh is my favorite sound in the world. The way you care
+                    about the little things, the way you understand me without words - <strong>Zoya</strong>, you are
+                    absolutely perfect in every imperfect way.</p>
+
+                <p>I promise to love you on your good days and bad days, to support your dreams, to make you laugh when
+                    you want to cry, and to remind you every single day how incredibly special you are.</p>
+            </div>
+
+            <div class="romantic-quote">
+                "In a sea of people, my eyes will always search for you, Zoya."
+            </div>
+
+            <div class="special-message-box">
+                💕 Thank you for choosing US, Zoya! 💕<br>
+                You are my today and all of my tomorrows.<br>
+                Forever and always, my love!
+            </div>
+
+            <div class="love-letter">
+                <p><strong>To Zoya, the love of my life:</strong></p>
+                <p
+                    style="text-align: center; font-family: 'Pacifico', cursive; font-size: 1.4rem; color: #ff1493; margin-top: 1rem;">
+                    I love you more than words can express! ❤️
+                </p>
+            </div>
+
+            <a href="index.html" class="back-button">💝 Explore More Love Messages</a>
+        </div>
+    </div>
+
+    <div class="floating-hearts">
+        <div class="heart">💕</div>
+        <div class="heart">💖</div>
+        <div class="heart">💗</div>
+        <div class="heart">💝</div>
+        <div class="heart">❤️</div>
+        <div class="heart">💕</div>
+        <div class="heart">💖</div>
+        <div class="heart">💗</div>
+    </div>
+
+    <script>
+        // Create raining hearts effect
+        function createRainingHearts() {
+            const container = document.getElementById('rainingHearts');
+            const hearts = ['💕', '💖', '💗', '💝', '❤️', '💞', '💓', '💘'];
+
+            setInterval(() => {
+                const heart = document.createElement('div');
+                heart.className = 'rain-heart';
+                heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.animationDuration = (Math.random() * 2 + 3) + 's';
+                heart.style.animationDelay = Math.random() * 2 + 's';
+                heart.style.fontSize = (Math.random() * 1.5 + 1) + 'rem';
+
+                container.appendChild(heart);
+
+                setTimeout(() => heart.remove(), 6000);
+            }, 300);
+        }
+
+        createRainingHearts();
+
+        // Create sparkle effect on load
+        function createSparkles() {
+            for (let i = 0; i < 30; i++) {
+                setTimeout(() => {
+                    const sparkle = document.createElement('div');
+                    sparkle.textContent = '✨';
+                    sparkle.style.position = 'fixed';
+                    sparkle.style.left = Math.random() * 100 + '%';
+                    sparkle.style.top = Math.random() * 100 + '%';
+                    sparkle.style.fontSize = Math.random() * 2 + 1 + 'rem';
+                    sparkle.style.pointerEvents = 'none';
+                    sparkle.style.zIndex = '1000';
+
+                    document.body.appendChild(sparkle);
+
+                    sparkle.animate([
+                        { opacity: 0, transform: 'scale(0) rotate(0deg)' },
+                        { opacity: 1, transform: 'scale(1.5) rotate(180deg)' },
+                        { opacity: 0, transform: 'scale(0) rotate(360deg)' }
+                    ], {
+                        duration: 2000,
+                        easing: 'ease-in-out'
+                    }).onfinish = () => sparkle.remove();
+                }, i * 100);
+            }
+        }
+
+        createSparkles();
+    </script>
+</body>
+
+</html>
